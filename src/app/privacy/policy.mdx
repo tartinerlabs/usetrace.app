@@ -40,7 +40,7 @@ Trace keeps your journal until you delete it. There is currently no automatic de
 
 ### iCloud sync (optional, off by default)
 
-If you turn on iCloud sync in Settings, Trace stores your journal in the private iCloud database of your own Apple Account so it can be restored and shared across your devices. Each day is encrypted on your device before upload, with a key stored in your iCloud Keychain. We cannot decrypt it, and there is no password we can use to recover it. Apple can still see limited information about the stored records, such as their size and when they change. Raw location readings and motion readings are not synced. iCloud is provided by Apple under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+If you turn on iCloud sync, Trace stores your journal in the private iCloud database of your own Apple Account so it can be restored and shared across your devices. Each day is encrypted on your device before upload, with a key stored in your iCloud Keychain. We cannot decrypt it, and there is no password we can use to recover it. Apple can still see limited information about the stored records, such as their size and when they change. Raw location readings and motion readings are not synced. Each device's model name is kept in the same encrypted journal, so Trace can show which device recorded a stay or journey. iCloud is provided by Apple under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
 ### Apple services
 
@@ -60,7 +60,7 @@ iOS and iPadOS can also give Trace reports of crashes, freezes and heavy resourc
 
 ### Feedback and bug reports
 
-When you send feedback or report a bug, Trace shows you what will be sent before you send it. It includes your message and only what you choose to add, such as device information, recording status, crash and battery reports, screenshots or a day, journey or visit from your journal. Journal attachments are readable, not encrypted.
+When you send feedback or report a bug, Trace shows you what will be sent before you send it. It includes your message and only what you choose to add, such as device information, recording status, crash and battery reports, screenshots or a day, journey or visit from your journal. Journal attachments are readable, not encrypted. If you answer the daily story survey, Trace sends your answers and any comment, the Trace and iOS versions, and whether Apple Intelligence is available on your device.
 
 From Trace 1.1, Trace sends your report over an encrypted connection to our reports service at api.usetrace.app, which runs on Cloudflare. The service files it, with its attachments, as an issue in a private GitHub repository that only the Trace team can open. To stop the same report being filed twice, the service keeps the report's random identifier, and nothing else, for a short time in an Upstash database in the EU. To limit how many reports can be sent in a minute, the service uses your IP address while it handles the report and does not keep it. A report does not include your name, email address or Apple Account, so we cannot reply to it unless you add a way to contact you. Earlier versions of Trace prepare an email in your mail app instead.
 
