@@ -26,7 +26,6 @@ const ICON_NAMES = [
   "add",
   "arrow_forward",
   "auto_awesome",
-  "beach_access",
   "block",
   "calendar_today",
   "cancel",
@@ -50,7 +49,6 @@ const ICON_NAMES = [
   "location_on",
   "lock",
   "menu_book",
-  "museum",
   "park",
   "pause",
   "pause_circle",
@@ -63,6 +61,7 @@ const ICON_NAMES = [
   "waves",
   "widgets",
   "wifi",
+  "work",
 ];
 const ICON_FONT_URL = `https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,300..700,0..1,0&icon_names=${ICON_NAMES.join(",")}&display=block`;
 

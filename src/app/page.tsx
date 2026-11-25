@@ -10,15 +10,15 @@ import {
   ACTIVITIES,
   DAY_POINTS,
   DAY_TOTALS,
-  GARDENS,
-  HILLS_DRIVE,
+  DOLORES_PARK,
+  FERRY_BUILDING,
   HOME,
+  HOME_DRIVE,
   JOURNEYS,
-  MUSEUM,
   SAMPLE_DAY,
-  SEASIDE,
   STATION,
   STAY_OPACITY,
+  WORK,
 } from "@/lib/sample-day";
 import {
   APP_STORE_NAME,
@@ -128,16 +128,16 @@ const PHONE_VIEW: MapView = {
 const PLAYBACK_VIEW: MapView = {
   width: 560,
   height: 360,
-  fit: HILLS_DRIVE,
+  fit: HOME_DRIVE,
   padding: 64,
 };
 
 const DAY_PINS: MapPin[] = [
-  { at: HOME, label: "Home", side: "u" },
+  { at: HOME, label: "Home", side: "d" },
+  { at: DOLORES_PARK, label: "Dolores Park", side: "u" },
   { at: STATION, side: "d" },
-  { at: MUSEUM, label: "Museum", side: "d" },
-  { at: SEASIDE, label: "Seaside", side: "d" },
-  { at: GARDENS, label: "Hilltop gardens", side: "r" },
+  { at: WORK, label: "Work", side: "l" },
+  { at: FERRY_BUILDING, label: "Ferry Building", side: "u" },
 ];
 
 function RibbonStrip({ className }: { className: string }) {
@@ -226,7 +226,7 @@ async function TodayPhone() {
           </span>
           <div className="mt-4 flex items-center justify-between gap-4">
             <span className="text-headline text-secondary leading-tight">
-              A long day out, from the gardens to the sea.
+              A workday in the city, with lunch by the bay.
             </span>
             <span className="shrink-0 rounded-full bg-surface px-4 py-2.5 font-semibold text-subhead">
               Daily story
@@ -356,26 +356,26 @@ function PaperPieces() {
       </div>
       <div className="hero-rise absolute top-5 left-51.5 flex rotate-6 items-center gap-1.75 rounded-full bg-sun py-2 pr-3.75 pl-2.25 font-bold text-base text-on-sun shadow-sticker">
         <span className="flex size-6 items-center justify-center rounded-full bg-white/20">
-          <Icon name="museum" className="text-sm" />
+          <Icon name="restaurant" className="text-sm" />
         </span>
-        Museum
+        Ferry Building
       </div>
       <div className="hero-rise absolute top-59 left-4.5 flex -rotate-6 items-center gap-1.75 rounded-full bg-ink py-2 pr-3.75 pl-2.25 font-bold text-base text-on-ink shadow-sticker">
         <span className="flex size-6 items-center justify-center rounded-full bg-white/20">
-          <Icon name="beach_access" className="text-sm" />
+          <Icon name="park" className="text-sm" />
         </span>
-        Seaside
+        Dolores Park
       </div>
       <div className="hero-rise absolute top-90 left-11 flex w-75 rotate-4 rounded-[15px] bg-ink text-left text-on-night shadow-[0_16px_28px_-14px_rgba(27,27,25,0.6)]">
         <div className="min-w-0 flex-1 px-3.75 py-3.25">
           <div className="font-extrabold text-caption text-night-secondary tracking-caps">
             DRIVE
           </div>
-          <div className="font-bold text-lg">Up to the hills</div>
+          <div className="font-bold text-lg">Home from work</div>
         </div>
         <div className="flex w-18 flex-none flex-col items-center justify-center border-perforation border-l-2 border-dashed font-bold text-night-secondary text-xs">
-          <span>15:40</span>
-          <span>30 min</span>
+          <span>17:30</span>
+          <span>28 min</span>
         </div>
       </div>
       <div className="hero-rise absolute top-17.5 right-1.5 w-75 rotate-5 rounded-3xl bg-surface px-5 py-4.5 text-left shadow-paper">
@@ -405,35 +405,35 @@ const PLACES = [
     name: "Home",
     icon: "home",
     visits: 64,
-    usual: "Usually arrives 19:05",
+    usual: "Usually arrives 18:00",
     private: true,
   },
   {
-    name: "Seaside",
-    icon: "beach_access",
+    name: "Work",
+    icon: "work",
     visits: 41,
-    usual: "Usually arrives 13:05",
-    private: false,
+    usual: "Usually arrives 08:30",
+    private: true,
   },
   {
-    name: "Food market",
+    name: "Ferry Building",
     icon: "restaurant",
-    visits: 29,
-    usual: "Usually arrives 12:40",
+    visits: 23,
+    usual: "Usually arrives 12:30",
     private: false,
   },
   {
-    name: "Bookshop",
-    icon: "menu_book",
-    visits: 18,
-    usual: "Usually arrives 17:20",
+    name: "Mission Dolores Park",
+    icon: "park",
+    visits: 17,
+    usual: "Usually arrives 07:25",
     private: false,
   },
   {
-    name: "Museum",
-    icon: "museum",
-    visits: 12,
-    usual: "Usually arrives 09:16",
+    name: "Golden Gate Park",
+    icon: "park",
+    visits: 6,
+    usual: "Usually arrives 13:30",
     private: false,
   },
 ];

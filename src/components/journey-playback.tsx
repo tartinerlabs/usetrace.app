@@ -4,10 +4,11 @@ import { useEffect, useRef, useState } from "react";
 import { onScrollFrame } from "@/components/chapter-rail";
 import { DayMap, type MapView } from "@/components/day-map";
 import {
-  HILLS_DRIVE as DRIVE,
-  GARDENS,
+  HOME_DRIVE as DRIVE,
+  HOME,
+  HOME_DRIVE_KM,
   type Point,
-  SEASIDE,
+  WORK,
 } from "@/lib/sample-day";
 
 const PLAY_MS = 9000;
@@ -87,8 +88,8 @@ export function JourneyPlayback({
   }, []);
 
   const driven = along(DRIVE, Math.max(0.001, progress));
-  const minutes = 15 * 60 + 40 + Math.round(30 * progress);
-  const label = `${Math.floor(minutes / 60)}:${String(minutes % 60).padStart(2, "0")} · ${(17.8 * progress).toFixed(1)} KM`;
+  const minutes = 17 * 60 + 30 + Math.round(28 * progress);
+  const label = `${Math.floor(minutes / 60)}:${String(minutes % 60).padStart(2, "0")} · ${(HOME_DRIVE_KM * progress).toFixed(1)} KM`;
 
   return (
     <div
@@ -97,7 +98,7 @@ export function JourneyPlayback({
     >
       <div
         role="img"
-        aria-label="Playback of the drive from the seaside up to the hilltop gardens."
+        aria-label="Playback of the drive home from work."
         className="relative aspect-14/9 bg-canvas"
       >
         <DayMap
@@ -110,8 +111,8 @@ export function JourneyPlayback({
             { mode: "drive", points: driven },
           ]}
           pins={[
-            { at: SEASIDE, label: "Seaside", side: "r" },
-            { at: GARDENS, label: "Hilltop gardens", side: "l" },
+            { at: WORK, label: "Work", side: "r" },
+            { at: HOME, label: "Home", side: "l" },
             { at: driven[driven.length - 1], radius: 9, fill: "var(--sun)" },
           ]}
         />
@@ -151,9 +152,9 @@ export function JourneyPlayback({
           </div>
         </div>
         <div className="flex justify-between font-mono text-secondary text-xs">
-          <span>15:40 SEASIDE</span>
+          <span>17:30 WORK</span>
           <span className="text-ink tabular-nums">{label}</span>
-          <span>16:10 HILLTOP GARDENS</span>
+          <span>17:58 HOME</span>
         </div>
       </div>
     </div>
