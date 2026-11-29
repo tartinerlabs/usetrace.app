@@ -9,16 +9,16 @@
   }
 }
 
-/* Colours mirror the light ("Paper") variants in Trace/Assets.xcassets. Light only. */
+/* Colours mirror the light ("Mist") variants in Trace/Assets.xcassets. Light only. */
 :root {
   color-scheme: light;
-  --canvas: #f5f4f1;
+  --canvas: #f2f2f7;
   --surface: #ffffff;
-  --fill: #ece9e1;
-  --line: #e2dfd6;
-  --ink: #1b1b19;
-  --on-ink: #f7f6f2;
-  --secondary: #63635c;
+  --fill: #e5e5ea;
+  --line: #e0e0e5;
+  --ink: #1c1c1e;
+  --on-ink: #ffffff;
+  --secondary: #636366;
   --sun: #1e7458;
   --on-sun: #f4f2ec;
   --walk: #66751f;
@@ -33,11 +33,11 @@
   --night: #0e1014;
   --night-surface: #191c21;
   --night-line: #2a2e35;
-  --on-night: #f1efe9;
-  --night-secondary: #a3a49e;
+  --on-night: #f2f2f7;
+  --night-secondary: #a1a1a6;
   --peach: #8fd3b6;
-  /* Buttons: pine on paper, mint on a night page. */
-  --accent: var(--sun);
+  /* Buttons and selection: Ink. Pine (--sun, --peach) is for the brand only. */
+  --accent: var(--ink);
   --on-accent: #ffffff;
 }
 
@@ -151,8 +151,8 @@ body:has(.page-night) {
   --on-ink: var(--night);
   --secondary: var(--night-secondary);
   --body: var(--night-secondary);
-  --accent: var(--peach);
-  --on-accent: var(--night);
+  --accent: var(--on-night);
+  --on-accent: #121316;
 }
 
 /* Follow the iOS Dynamic Type setting in Safari; elsewhere keep the browser default. */
@@ -176,7 +176,7 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid var(--sun);
+  outline: 2px solid var(--ink);
   outline-offset: 3px;
 }
 

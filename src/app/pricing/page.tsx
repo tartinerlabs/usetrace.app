@@ -142,7 +142,7 @@ export default function Page() {
             className="font-extrabold text-[clamp(40px,6vw,72px)] leading-none tracking-title"
           >
             {HEADING}
-            <span className="block text-peach">{SUBHEADING}</span>
+            <span className="block text-on-night">{SUBHEADING}</span>
           </h1>
           <ul className="flex flex-col gap-1 text-secondary text-sm sm:items-end">
             {FACTS.map((fact) => (
@@ -210,7 +210,7 @@ export default function Page() {
           <a
             href={GET_URL}
             data-ph-capture-attribute-cta="app-store"
-            className="inline-flex min-h-12 items-center rounded-full bg-peach px-7 font-semibold text-night motion-safe:transition-opacity hover:opacity-85"
+            className="inline-flex min-h-12 items-center rounded-full bg-accent px-7 font-semibold text-on-accent motion-safe:transition-opacity hover:opacity-85"
           >
             Get {PLUS}
           </a>

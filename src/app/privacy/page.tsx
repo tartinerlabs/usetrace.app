@@ -25,7 +25,7 @@ export default function Page() {
   return (
     // Literal JSX in MDX bypasses mdx-components, so placeholder <mark>s are
     // styled here. Top-level ones (the contact lines) stack one per line.
-    <article className="mx-auto max-w-2xl px-4 py-12 sm:px-6 [&>mark]:my-1 [&>mark]:table [&_mark]:rounded [&_mark]:bg-sun/20 [&_mark]:px-1 [&_mark]:text-ink [&_mark]:ring-1 [&_mark]:ring-sun/50">
+    <article className="mx-auto max-w-2xl px-4 py-12 sm:px-6 [&>mark]:my-1 [&>mark]:table [&_mark]:rounded [&_mark]:bg-ink/10 [&_mark]:px-1 [&_mark]:text-ink [&_mark]:ring-1 [&_mark]:ring-ink/40">
       <Policy />
     </article>
   );

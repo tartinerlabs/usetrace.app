@@ -40,7 +40,7 @@ const rules = [
 ];
 
 const linkClassName =
-  "text-ink underline decoration-line underline-offset-4 hover:decoration-sun";
+  "text-ink underline decoration-line underline-offset-4 hover:decoration-ink";
 
 export default function Page() {
   return (
