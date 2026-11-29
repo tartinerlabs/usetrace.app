@@ -176,8 +176,17 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid var(--ink);
+  outline: 2px solid var(--focus, var(--ink));
   outline-offset: 3px;
+}
+
+/* A dark section on a light page gets a light focus ring. A light card in it goes back to Ink. */
+.bg-night {
+  --focus: var(--on-night);
+}
+
+.bg-night .bg-surface {
+  --focus: var(--ink);
 }
 
 /* Material Symbols Rounded, loaded in the root layout. */
