@@ -257,7 +257,7 @@ async function TodayPhone() {
               <RibbonStrip className="h-6" />
             </div>
           </div>
-          <div className="absolute inset-x-6 bottom-6 flex h-15.5 items-center justify-around rounded-full bg-surface font-semibold text-footnote text-secondary shadow-[0_6px_20px_-8px_rgba(28,28,30,0.35)]">
+          <div className="absolute inset-x-6 bottom-6 flex h-15.5 items-center justify-around rounded-full bg-surface font-semibold text-footnote text-secondary shadow-[0_6px_20px_-8px_rgba(26,28,31,0.35)]">
             {TODAY_TABS.map((tab, index) => (
               <span key={tab} className={index === 0 ? "text-ink" : undefined}>
                 {tab}
@@ -366,7 +366,7 @@ function PaperPieces() {
         </span>
         Seaside
       </div>
-      <div className="hero-rise absolute top-90 left-11 flex w-75 rotate-4 rounded-[15px] bg-ink text-left text-on-night shadow-[0_16px_28px_-14px_rgba(28,28,30,0.6)]">
+      <div className="hero-rise absolute top-90 left-11 flex w-75 rotate-4 rounded-[15px] bg-ink text-left text-on-night shadow-[0_16px_28px_-14px_rgba(26,28,31,0.6)]">
         <div className="min-w-0 flex-1 px-3.75 py-3.25">
           <div className="font-extrabold text-caption text-night-secondary tracking-caps">
             DRIVE
@@ -643,7 +643,7 @@ export default function Home() {
           aria-labelledby="hero-heading"
           className="relative flex flex-col items-center gap-4.5 overflow-hidden px-gutter pt-[clamp(24px,4vw,48px)] pb-28 text-center"
         >
-          <p className="tag-drop mb-1.5 inline-flex -rotate-2 rounded-[13px] bg-ink text-left font-bold text-[clamp(15px,1.5vw,18px)] text-on-ink tracking-[-0.1px] shadow-[0_14px_24px_-14px_rgba(28,28,30,0.6)]">
+          <p className="tag-drop mb-1.5 inline-flex -rotate-2 rounded-[13px] bg-ink text-left font-bold text-[clamp(15px,1.5vw,18px)] text-on-ink tracking-[-0.1px] shadow-[0_14px_24px_-14px_rgba(26,28,31,0.6)]">
             <span className="px-4 py-2.5">A private location timeline</span>
             <span className="flex items-center border-perforation border-l-2 border-dashed px-3.5 py-2.5 font-extrabold text-[0.75em] text-night-secondary uppercase tracking-caps">
               for iPhone
@@ -654,7 +654,7 @@ export default function Home() {
             className="pb-[0.2em] font-extrabold text-[clamp(60px,10vw,148px)] leading-[0.94] tracking-display"
           >
             {TAGLINE.slice(0, accentAt)}
-            <span className="relative inline-block whitespace-nowrap text-ink">
+            <span className="relative inline-block whitespace-nowrap text-sun">
               {TAGLINE.slice(accentAt)}
               <RouteLine />
             </span>
@@ -741,9 +741,7 @@ export default function Home() {
               <HistoryCalendar />
             </div>
             <div className="flex min-w-0 flex-col gap-4.5">
-              <p className="font-bold text-base text-night-secondary">
-                History
-              </p>
+              <p className="font-bold text-base text-peach">History</p>
               <h2 className={heading}>Find any day, months later.</h2>
               <p className={`max-w-36ch text-night-secondary ${lead}`}>
                 Where was I on that Saturday in March? Open the day. The map
@@ -756,7 +754,7 @@ export default function Home() {
         <section className={section}>
           <article className={split}>
             <div className="flex min-w-0 flex-1 flex-col gap-4.5">
-              <p className="font-bold text-base text-secondary">Playback</p>
+              <p className="font-bold text-base text-sun">Playback</p>
               <h2 className={heading}>Play back a journey.</h2>
               <p className={`max-w-36ch text-body ${lead}`}>
                 Move the slider to go back in time. The map shows where you were
@@ -775,7 +773,7 @@ export default function Home() {
               <PlacesCard />
             </div>
             <div className="flex min-w-0 flex-1 flex-col gap-4.5">
-              <p className="font-bold text-base text-secondary">Places</p>
+              <p className="font-bold text-base text-sun">Places</p>
               <h2 className={heading}>Know the places you go.</h2>
               <p className={`max-w-36ch text-body ${lead}`}>
                 See how frequently you go and when you usually arrive. Make a
@@ -788,7 +786,7 @@ export default function Home() {
         <section className={section}>
           <div className={split}>
             <div className="flex min-w-0 flex-1 flex-col gap-4.5">
-              <p className="font-bold text-base text-secondary">Explored map</p>
+              <p className="font-bold text-base text-sun">Explored map</p>
               <h2 className={heading}>No streaks. No scores.</h2>
               <p className={`max-w-36ch text-body ${lead}`}>
                 A quiet day at home does not remove progress. As you go to new
@@ -803,9 +801,7 @@ export default function Home() {
 
         <section className={`bg-fill ${section}`}>
           <div className="mx-auto flex max-w-cta flex-col items-center gap-4.5 px-gutter text-center">
-            <p className="font-bold text-base text-secondary">
-              Google Maps Timeline
-            </p>
+            <p className="font-bold text-base text-sun">Google Maps Timeline</p>
             <h2 className={heading}>Bring your history with you.</h2>
             <p className={`max-w-[46ch] text-body ${lead}`}>
               Export your Timeline from the Google Maps app on your phone. Then
@@ -894,7 +890,7 @@ export default function Home() {
               id="cta-heading"
               className="font-extrabold text-[clamp(50px,8vw,112px)] leading-[0.96] tracking-display"
             >
-              Start your <span className="text-ink">first day.</span>
+              Start your <span className="text-sun">first day.</span>
             </h2>
             <p className="max-w-36ch text-ink-soft text-intro leading-intro">
               Install Trace and tap Start my journal. Tonight, your day is on

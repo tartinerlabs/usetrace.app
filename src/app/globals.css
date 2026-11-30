@@ -9,18 +9,18 @@
   }
 }
 
-/* Colours mirror the light ("Mist") variants in Trace/Assets.xcassets. Light only. */
+/* Colours mirror the light ("Mist", Pine + tint) variants in Trace/Assets.xcassets. Light only. */
 :root {
   color-scheme: light;
-  --canvas: #f2f2f7;
+  --canvas: #f2f3f5;
   --surface: #ffffff;
-  --fill: #e5e5ea;
-  --line: #e0e0e5;
-  --ink: #1c1c1e;
+  --fill: #e6e8ec;
+  --line: #dcdfe4;
+  --ink: #1a1c1f;
   --on-ink: #ffffff;
-  --secondary: #636366;
-  --sun: #1e7458;
-  --on-sun: #f4f2ec;
+  --secondary: #5f636b;
+  --sun: #1a6650;
+  --on-sun: #ffffff;
   --walk: #66751f;
   --cycle: #187687;
   --train: #6953a3;
@@ -30,14 +30,19 @@
   --place: #5f7161;
   --body: #4a4a44;
   /* Night: the privacy, questions and download sections and the footer. */
-  --night: #0e1014;
-  --night-surface: #191c21;
-  --night-line: #2a2e35;
-  --on-night: #f2f2f7;
-  --night-secondary: #a1a1a6;
-  --peach: #8fd3b6;
-  /* Buttons and selection: Ink. Pine (--sun, --peach) is for the brand only. */
-  --accent: var(--ink);
+  --night: #0e1013;
+  --night-surface: #1a1c20;
+  --night-line: #2a2d33;
+  --on-night: #f0f1f3;
+  --night-secondary: #a2a6ae;
+  --peach: #8bd0b3;
+  /* Chips, selected states and soft badges. */
+  --pine-wash: #c8e6d7;
+  --on-pine-wash: #1a6650;
+  --night-pine-wash: #1f4236;
+  --on-night-pine-wash: #a8e2c9;
+  /* Buttons: Pine on Mist, light Pine on a night page. */
+  --accent: var(--sun);
   --on-accent: #ffffff;
 }
 
@@ -81,6 +86,8 @@
   --color-on-night: var(--on-night);
   --color-night-secondary: var(--night-secondary);
   --color-peach: var(--peach);
+  --color-pine-wash: var(--pine-wash);
+  --color-on-pine-wash: var(--on-pine-wash);
   --color-accent: var(--accent);
   --color-on-accent: var(--on-accent);
   /* Fixed tones: hero text, link underlines, ticket perforations, empty days, "No". */
@@ -151,8 +158,11 @@ body:has(.page-night) {
   --on-ink: var(--night);
   --secondary: var(--night-secondary);
   --body: var(--night-secondary);
-  --accent: var(--on-night);
-  --on-accent: #121316;
+  --accent: var(--peach);
+  --on-accent: var(--night);
+  --pine-wash: var(--night-pine-wash);
+  --on-pine-wash: var(--on-night-pine-wash);
+  --focus: var(--peach);
 }
 
 /* Follow the iOS Dynamic Type setting in Safari; elsewhere keep the browser default. */
@@ -176,17 +186,17 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid var(--focus, var(--ink));
+  outline: 2px solid var(--focus, var(--sun));
   outline-offset: 3px;
 }
 
-/* A dark section on a light page gets a light focus ring. A light card in it goes back to Ink. */
+/* A dark section gets a light Pine focus ring. A light card in it goes back to Pine. */
 .bg-night {
-  --focus: var(--on-night);
+  --focus: var(--peach);
 }
 
 .bg-night .bg-surface {
-  --focus: var(--ink);
+  --focus: var(--sun);
 }
 
 /* Material Symbols Rounded, loaded in the root layout. */

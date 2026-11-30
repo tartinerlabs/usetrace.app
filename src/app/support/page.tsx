@@ -216,7 +216,7 @@ const sections: { heading: string; items: FaqItem[] }[] = [
 ];
 
 const linkClassName =
-  "text-ink underline decoration-line underline-offset-4 hover:decoration-ink";
+  "text-ink underline decoration-line underline-offset-4 hover:decoration-sun";
 
 export default function Page() {
   return (
@@ -245,7 +245,7 @@ export default function Page() {
         <p className="mt-3 text-secondary leading-relaxed">
           Send an email to{" "}
           {SUPPORT_EMAIL.startsWith("[") ? (
-            <mark className="rounded bg-ink/10 px-1 text-ink ring-1 ring-ink/40">
+            <mark className="rounded bg-sun/20 px-1 text-ink ring-1 ring-sun/50">
               {SUPPORT_EMAIL}
             </mark>
           ) : (

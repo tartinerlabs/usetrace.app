@@ -77,7 +77,7 @@ export function PricingPlans() {
           <a
             href={GET_URL}
             data-ph-capture-attribute-cta="app-store"
-            className="mt-5 inline-flex min-h-12 w-full items-center justify-between gap-3 rounded-full bg-accent px-6 font-semibold text-on-accent motion-safe:transition-opacity hover:opacity-85"
+            className="mt-5 inline-flex min-h-12 w-full items-center justify-between gap-3 rounded-full bg-peach px-6 font-semibold text-night motion-safe:transition-opacity hover:opacity-85"
           >
             Get {PLUS}
             <span aria-hidden="true" className="icon text-xl">
@@ -110,7 +110,7 @@ export function PricingPlans() {
             ))}
           </fieldset>
           {plan.badge && (
-            <p className="rounded-full bg-line px-3 py-1.5 font-semibold text-ink text-sm">
+            <p className="rounded-full bg-pine-wash px-3 py-1.5 font-semibold text-on-pine-wash text-sm">
               {plan.badge}
             </p>
           )}

@@ -24,7 +24,7 @@ const components: MDXComponents = {
   ),
   ul: (props) => (
     <ul
-      className="my-4 list-disc space-y-2 pl-6 text-base text-secondary leading-relaxed marker:text-ink"
+      className="my-4 list-disc space-y-2 pl-6 text-base text-secondary leading-relaxed marker:text-sun"
       {...props}
     />
   ),
@@ -37,14 +37,14 @@ const components: MDXComponents = {
   li: (props) => <li className="pl-1" {...props} />,
   a: (props) => (
     <a
-      className="text-ink underline decoration-line underline-offset-4 hover:decoration-ink"
+      className="text-ink underline decoration-line underline-offset-4 hover:decoration-sun"
       {...props}
     />
   ),
   strong: (props) => <strong className="font-semibold text-ink" {...props} />,
   mark: (props) => (
     <mark
-      className="rounded bg-ink/10 px-1 text-ink ring-1 ring-ink/40"
+      className="rounded bg-sun/20 px-1 text-ink ring-1 ring-sun/50"
       {...props}
     />
   ),
