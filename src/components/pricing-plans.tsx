@@ -110,7 +110,7 @@ export function PricingPlans() {
             ))}
           </fieldset>
           {plan.badge && (
-            <p className="rounded-full bg-line px-3 py-1.5 font-semibold text-ink text-sm">
+            <p className="rounded-full bg-pine-wash px-3 py-1.5 font-semibold text-on-pine-wash text-sm">
               {plan.badge}
             </p>
           )}
