@@ -18,9 +18,7 @@ const nextConfig: NextConfig = {
     },
   },
   experimental: {
-    mcpServer: true,
-    turbopackFileSystemCacheForBuild: true,
-    turbopackGc: true,
+    requestInsights: true,
     turbopackLazyDynamicImports: true,
     turbopackRustReactCompiler: true,
     typedEnv: true,

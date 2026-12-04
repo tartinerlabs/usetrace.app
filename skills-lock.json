@@ -1,11 +1,18 @@
 {
-  "version": 1,
   "skills": {
+    "next-performance": {
+      "commit": "23f424a275f2a4558c8c21f9d6cbf35b82424a99",
+      "computedHash": "2fb210201ecac38fa78da58ddeab7df296212f9522426ab4f69a010521c33123",
+      "skillPath": "skills/next-performance/SKILL.md",
+      "source": "vercel/next.js",
+      "sourceType": "github"
+    },
     "portless": {
-      "source": "vercel-labs/portless",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/portless/SKILL.md",
-      "computedHash": "8d079a4c36926f53f29e6e43c49a5a77e448400cd14ac262cdffae56045e9329"
+      "source": "vercel-labs/portless",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
