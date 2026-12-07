@@ -2,12 +2,13 @@
   "name": "trace-promo",
   "version": "1.0.0",
   "description": "My Remotion video",
-  "repository": {},
-  "license": "UNLICENSED",
-  "engines": {
-    "node": "^20.19.0 || ^22.13.0 || >=24"
-  },
   "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc"
+  },
   "dependencies": {
     "@remotion/cli": "4.0.541",
     "@remotion/google-fonts": "4.0.541",
@@ -27,14 +28,5 @@
     "eslint": "10.12.0",
     "prettier": "3.8.1",
     "typescript": "5.9.3"
-  },
-  "scripts": {
-    "dev": "remotion studio",
-    "build": "remotion bundle",
-    "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
-  },
-  "allowScripts": {
-    "esbuild": false
   }
 }
