@@ -257,7 +257,7 @@ async function TodayPhone() {
               <RibbonStrip className="h-6" />
             </div>
           </div>
-          <div className="absolute inset-x-6 bottom-6 flex h-15.5 items-center justify-around rounded-full bg-surface font-semibold text-footnote text-secondary shadow-[0_6px_20px_-8px_rgba(27,27,25,0.35)]">
+          <div className="absolute inset-x-6 bottom-6 flex h-15.5 items-center justify-around rounded-full bg-surface font-semibold text-footnote text-secondary shadow-[0_6px_20px_-8px_rgba(26,28,31,0.35)]">
             {TODAY_TABS.map((tab, index) => (
               <span key={tab} className={index === 0 ? "text-ink" : undefined}>
                 {tab}
@@ -366,7 +366,7 @@ function PaperPieces() {
         </span>
         Seaside
       </div>
-      <div className="hero-rise absolute top-90 left-11 flex w-75 rotate-4 rounded-[15px] bg-ink text-left text-on-night shadow-[0_16px_28px_-14px_rgba(27,27,25,0.6)]">
+      <div className="hero-rise absolute top-90 left-11 flex w-75 rotate-4 rounded-[15px] bg-ink text-left text-on-night shadow-[0_16px_28px_-14px_rgba(26,28,31,0.6)]">
         <div className="min-w-0 flex-1 px-3.75 py-3.25">
           <div className="font-extrabold text-caption text-night-secondary tracking-caps">
             DRIVE
@@ -643,7 +643,7 @@ export default function Home() {
           aria-labelledby="hero-heading"
           className="relative flex flex-col items-center gap-4.5 overflow-hidden px-gutter pt-[clamp(24px,4vw,48px)] pb-28 text-center"
         >
-          <p className="tag-drop mb-1.5 inline-flex -rotate-2 rounded-[13px] bg-ink text-left font-bold text-[clamp(15px,1.5vw,18px)] text-on-ink tracking-[-0.1px] shadow-[0_14px_24px_-14px_rgba(27,27,25,0.6)]">
+          <p className="tag-drop mb-1.5 inline-flex -rotate-2 rounded-[13px] bg-ink text-left font-bold text-[clamp(15px,1.5vw,18px)] text-on-ink tracking-[-0.1px] shadow-[0_14px_24px_-14px_rgba(26,28,31,0.6)]">
             <span className="px-4 py-2.5">A private location timeline</span>
             <span className="flex items-center border-perforation border-l-2 border-dashed px-3.5 py-2.5 font-extrabold text-[0.75em] text-night-secondary uppercase tracking-caps">
               for iPhone
