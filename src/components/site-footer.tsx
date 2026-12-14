@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { BRAND } from "@/lib/site";
 
 export function SiteFooter() {
   return (
@@ -36,7 +35,7 @@ export function SiteFooter() {
               </Link>
             </li>
             {/* Literal year: new Date() is not allowed during prerender with cacheComponents. */}
-            <li>© 2026 {BRAND}</li>
+            <li>© 2026 Tartiner Labs</li>
           </ul>
         </nav>
       </div>
