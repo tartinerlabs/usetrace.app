@@ -1,4 +1,4 @@
-// The illustrative day that the home page follows: Tuesday 9 January.
+// The illustrative day that the home page follows: Tuesday 9 January, in San Francisco.
 
 export type Activity = "walk" | "cycle" | "train" | "drive" | "place";
 
@@ -52,84 +52,125 @@ export const ACTIVITIES: Record<
 
 export type DayPart = { kind: Activity; name: string; minutes: number };
 
-// A day out from the city to the sea. The places have everyday names, so the
-// sample shows no real home or work.
+// A day in San Francisco, from the Mission out to the ocean and up Twin Peaks.
+// Public places have their real names. Home stays generic, so the sample shows
+// no one's real home or work.
 export const SAMPLE_DAY: DayPart[] = [
   { kind: "place", name: "Home", minutes: 520 },
-  { kind: "walk", name: "Walk", minutes: 25 },
-  { kind: "train", name: "Train", minutes: 11 },
-  { kind: "place", name: "Museum", minutes: 194 },
+  { kind: "walk", name: "Walk", minutes: 7 },
+  { kind: "train", name: "Train", minutes: 9 },
+  { kind: "walk", name: "Walk", minutes: 7 },
+  { kind: "place", name: "SFMOMA", minutes: 200 },
   { kind: "drive", name: "Drive", minutes: 35 },
-  { kind: "place", name: "Seaside", minutes: 155 },
-  { kind: "drive", name: "Drive", minutes: 30 },
-  { kind: "place", name: "Hilltop gardens", minutes: 130 },
-  { kind: "drive", name: "Drive", minutes: 45 },
-  { kind: "place", name: "Home", minutes: 295 },
+  { kind: "place", name: "Ocean Beach", minutes: 162 },
+  { kind: "drive", name: "Drive", minutes: 20 },
+  { kind: "place", name: "Twin Peaks", minutes: 135 },
+  { kind: "drive", name: "Drive", minutes: 15 },
+  { kind: "place", name: "Home", minutes: 330 },
 ];
 
-/** The totals of the sample day. The distance is illustrative. */
-export const DAY_TOTALS = { km: 79.1, motion: "2h 26m", places: 4 };
+/** The totals of the sample day, the same as in the app's designs. */
+export const DAY_TOTALS = { km: 33.8, motion: "1h 33m", places: 4 };
 
-/** A map point: 2048 units to a degree of latitude, from 9.5° W and 38.85° N. */
+/** A map point: 2048 units to a degree of latitude, from 122.55° W and 37.82° N. */
 export type Point = [x: number, y: number];
 export type Mode = "walk" | "train" | "drive";
 
 // A degree of longitude is shorter at this latitude.
-const X_SCALE = 2048 * Math.cos((38.72 * Math.PI) / 180);
+const X_SCALE = 2048 * Math.cos((37.77 * Math.PI) / 180);
 
 const at = (lat: number, lng: number): Point => [
-  (lng + 9.5) * X_SCALE,
-  (38.85 - lat) * 2048,
+  (lng + 122.55) * X_SCALE,
+  (37.82 - lat) * 2048,
 ];
 
 /** The latitude and longitude of a map point. */
 export const toLatLng = ([x, y]: Point): [lat: number, lng: number] => [
-  38.85 - y / 2048,
-  x / X_SCALE - 9.5,
+  37.82 - y / 2048,
+  x / X_SCALE - 122.55,
 ];
 
-export const HOME = at(38.7115, -9.13);
-export const STATION = at(38.7062, -9.1447);
-export const MUSEUM = at(38.699, -9.2003);
-export const SEASIDE = at(38.697, -9.421);
-export const GARDENS = at(38.7876, -9.3906);
+export const HOME = at(37.7555, -122.4205);
+/** 24th St Mission BART. */
+export const STATION = at(37.7522, -122.4185);
+export const MUSEUM = at(37.7859, -122.4009);
+export const OCEAN_BEACH = at(37.7604, -122.5097);
+/** Christmas Tree Point, the lookout on Twin Peaks. */
+export const TWIN_PEAKS = at(37.7529, -122.4476);
 
-// The routes of the day, in order. They are illustrative, not exact roads.
+// The routes of the day, in order, along Apple Maps routes and the BART line.
 export const JOURNEYS: { mode: Mode; points: Point[]; opacity?: number }[] = [
   {
     mode: "walk",
-    points: [HOME, at(38.7085, -9.137), STATION],
+    points: [HOME, at(37.7522, -122.4196), STATION],
   },
   {
     mode: "train",
-    points: [STATION, at(38.7052, -9.156), at(38.7032, -9.1799), MUSEUM],
+    points: [
+      STATION,
+      at(37.765, -122.4197),
+      at(37.7796, -122.4138),
+      at(37.7844, -122.4079),
+      at(37.7892, -122.4015),
+    ],
+  },
+  {
+    mode: "walk",
+    points: [at(37.7892, -122.4015), at(37.787, -122.4), MUSEUM],
   },
   {
     mode: "drive",
     points: [
       MUSEUM,
-      at(38.698, -9.23),
-      at(38.699, -9.275),
-      at(38.688, -9.315),
-      at(38.682, -9.335),
-      at(38.688, -9.355),
-      at(38.703, -9.398),
-      SEASIDE,
+      at(37.787, -122.4),
+      at(37.7862, -122.399),
+      at(37.7832, -122.4027),
+      at(37.7803, -122.3997),
+      at(37.7749, -122.4064),
+      at(37.769, -122.4064),
+      at(37.7703, -122.4216),
+      at(37.7723, -122.4236),
+      at(37.7758, -122.4243),
+      at(37.7722, -122.4524),
+      at(37.7709, -122.4553),
+      at(37.7682, -122.4552),
+      at(37.7663, -122.4603),
+      at(37.7641, -122.5084),
+      at(37.7622, -122.5082),
+      at(37.7621, -122.5096),
+      OCEAN_BEACH,
     ],
   },
   {
     mode: "drive",
-    points: [SEASIDE, at(38.725, -9.425), at(38.76, -9.41), GARDENS],
+    points: [
+      OCEAN_BEACH,
+      at(37.764, -122.5099),
+      at(37.766, -122.4643),
+      at(37.7537, -122.4638),
+      at(37.7481, -122.4588),
+      at(37.7468, -122.4589),
+      at(37.7455, -122.4516),
+      at(37.7464, -122.4477),
+      at(37.7481, -122.4477),
+      at(37.748, -122.445),
+      at(37.7492, -122.4448),
+      at(37.7503, -122.4467),
+      at(37.7517, -122.4463),
+      TWIN_PEAKS,
+    ],
   },
   {
     mode: "drive",
     points: [
-      GARDENS,
-      at(38.785, -9.34),
-      at(38.765, -9.28),
-      at(38.752, -9.225),
-      at(38.742, -9.17),
-      at(38.72, -9.14),
+      TWIN_PEAKS,
+      at(37.7519, -122.4464),
+      at(37.7504, -122.4467),
+      at(37.7492, -122.4448),
+      at(37.7467, -122.4443),
+      at(37.7486, -122.4414),
+      at(37.7494, -122.4249),
+      at(37.755, -122.4254),
       HOME,
     ],
     // The way back sits back, so the day reads first.
@@ -137,8 +178,8 @@ export const JOURNEYS: { mode: Mode; points: Point[]; opacity?: number }[] = [
   },
 ];
 
-/** The drive from the seaside up to the hilltop gardens: 15:40 to 16:10, 17.8 km. */
-export const HILLS_DRIVE = JOURNEYS[3].points;
+/** The drive from Ocean Beach up to Twin Peaks: 15:40 to 16:00, 9.5 km. */
+export const PEAKS_DRIVE = JOURNEYS[4].points;
 
 /** Every point of the day, to fit a map to the whole day. */
 export const DAY_POINTS = JOURNEYS.flatMap((journey) => journey.points);

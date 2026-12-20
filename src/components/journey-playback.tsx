@@ -4,10 +4,10 @@ import { useEffect, useRef, useState } from "react";
 import { onScrollFrame } from "@/components/chapter-rail";
 import { DayMap, type MapView } from "@/components/day-map";
 import {
-  HILLS_DRIVE as DRIVE,
-  GARDENS,
+  PEAKS_DRIVE as DRIVE,
+  OCEAN_BEACH,
   type Point,
-  SEASIDE,
+  TWIN_PEAKS,
 } from "@/lib/sample-day";
 
 const PLAY_MS = 9000;
@@ -87,8 +87,8 @@ export function JourneyPlayback({
   }, []);
 
   const driven = along(DRIVE, Math.max(0.001, progress));
-  const minutes = 15 * 60 + 40 + Math.round(30 * progress);
-  const label = `${Math.floor(minutes / 60)}:${String(minutes % 60).padStart(2, "0")} · ${(17.8 * progress).toFixed(1)} KM`;
+  const minutes = 15 * 60 + 40 + Math.round(20 * progress);
+  const label = `${Math.floor(minutes / 60)}:${String(minutes % 60).padStart(2, "0")} · ${(9.5 * progress).toFixed(1)} KM`;
 
   return (
     <div
@@ -97,7 +97,7 @@ export function JourneyPlayback({
     >
       <div
         role="img"
-        aria-label="Playback of the drive from the seaside up to the hilltop gardens."
+        aria-label="Playback of the drive from Ocean Beach up to Twin Peaks."
         className="relative aspect-14/9 bg-canvas"
       >
         <DayMap
@@ -110,8 +110,8 @@ export function JourneyPlayback({
             { mode: "drive", points: driven },
           ]}
           pins={[
-            { at: SEASIDE, label: "Seaside", side: "r" },
-            { at: GARDENS, label: "Hilltop gardens", side: "l" },
+            { at: OCEAN_BEACH, label: "Ocean Beach", side: "r" },
+            { at: TWIN_PEAKS, label: "Twin Peaks", side: "l" },
             { at: driven[driven.length - 1], radius: 9, fill: "var(--sun)" },
           ]}
         />
@@ -151,9 +151,9 @@ export function JourneyPlayback({
           </div>
         </div>
         <div className="flex justify-between font-mono text-secondary text-xs">
-          <span>15:40 SEASIDE</span>
+          <span>15:40 OCEAN BEACH</span>
           <span className="text-ink tabular-nums">{label}</span>
-          <span>16:10 HILLTOP GARDENS</span>
+          <span>16:00 TWIN PEAKS</span>
         </div>
       </div>
     </div>
