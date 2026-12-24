@@ -44,8 +44,9 @@ export const ROWS: ComparisonRow[] = [
   },
   {
     topic: "Changes on other devices",
-    trace: "With iCloud sync, your journal is the same on each iPhone.",
-    traceStatus: "yes",
+    trace:
+      "Each device keeps its own journal. With iCloud sync, your devices share your saved places.",
+    traceStatus: "partly",
     other:
       "A change or a deletion on one device does not go to your other devices.",
     otherStatus: "no",

@@ -11,7 +11,7 @@ export const LIVE = process.env.VERCEL_ENV !== "production";
 export const PATH = "/arc-timeline-alternative";
 export const TITLE = `${BRAND} vs Arc Timeline`;
 export const HEADING = `${BRAND} vs Arc Timeline`;
-export const DESCRIPTION = `Compare ${BRAND} and Arc Timeline, two private location timelines for iPhone. ${BRAND} syncs between your iPhones, imports Google Timeline and works on iOS ${MIN_IOS}.`;
+export const DESCRIPTION = `Compare ${BRAND} and Arc Timeline, two private location timelines for iPhone. ${BRAND} can restore your journal on a new iPhone, imports Google Timeline and works on iOS ${MIN_IOS}.`;
 export const INTRO = `${BRAND} and Arc Timeline both record the places you go and the routes you take, with no account. Here is how they are different.`;
 
 // Arc facts come from the Arc Timeline 4 App Store listing (id6740688708) and
@@ -46,8 +46,9 @@ export const ROWS: ComparisonRow[] = [
   },
   {
     topic: "Same journal on each iPhone",
-    trace: "With iCloud sync, your journal is the same on each iPhone.",
-    traceStatus: "yes",
+    trace:
+      "Each device keeps its own journal. With iCloud sync, your devices share your saved places.",
+    traceStatus: "partly",
     other: "Arc lists iCloud backup. It does not list sync between devices.",
     otherStatus: "partly",
   },
@@ -82,11 +83,7 @@ export const ROWS: ComparisonRow[] = [
 ];
 
 // The three rows that matter most, for the summary card in the hero.
-export const HIGHLIGHTS = [
-  "Same journal on each iPhone",
-  "Import Google Timeline",
-  "iPhones",
-];
+export const HIGHLIGHTS = ["Cloud copy", "Import Google Timeline", "iPhones"];
 
 export const KEEP_ARC = [
   `You have years of Arc history. ${BRAND} cannot import Arc files.`,
@@ -97,7 +94,7 @@ export const KEEP_ARC = [
 export const FAQ: { question: string; answer: string }[] = [
   {
     question: `Is ${BRAND} a replacement for Arc Timeline?`,
-    answer: `For many people, yes. Both apps record the places you go and the routes you take, automatically, with no account. ${BRAND} also syncs your journal between your iPhones, imports Google Timeline and works on iOS ${MIN_IOS} or later.`,
+    answer: `For many people, yes. Both apps record the places you go and the routes you take, automatically, with no account. ${BRAND} can restore your journal on a new iPhone, imports Google Timeline and works on iOS ${MIN_IOS} or later.`,
   },
   {
     question: `Can I bring my Arc history to ${BRAND}?`,
