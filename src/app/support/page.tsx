@@ -127,15 +127,22 @@ const sections: { heading: string; items: FaqItem[] }[] = [
         answer: (
           <>
             <p>
-              With iCloud sync, turn on iCloud sync on the new iPhone and tap{" "}
-              <strong>Restore journal from iCloud</strong> in Settings. iCloud
-              sync needs iCloud Passwords &amp; Keychain.
+              Set up the new iPhone with Quick Start, and transfer your data
+              directly from your old iPhone. Or restore an encrypted backup from
+              your computer. Both bring your journal and its key. Keep your old
+              iPhone until you see your days on the new iPhone.
             </p>
             <p>
-              Without iCloud sync, move your data with Quick Start or with an
-              encrypted backup, in iCloud or on your computer. An unencrypted
-              backup on your computer does not include the key of your journal,
-              so Trace cannot open the journal on the new iPhone.
+              At this time, Trace cannot bring your journal back from iCloud on
+              a new iPhone. This applies to iCloud sync and to an iCloud backup.
+              We are working on an update that corrects this. If you use iCloud
+              sync, your journal stays in your iCloud account. Do not use{" "}
+              <strong>Erase Journal…</strong> on the new iPhone, because it also
+              deletes the iCloud copy.
+            </p>
+            <p>
+              An unencrypted backup on your computer does not include the key of
+              your journal, so Trace cannot open the journal on the new iPhone.
             </p>
           </>
         ),
