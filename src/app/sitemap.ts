@@ -32,6 +32,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.5,
     },
     {
+      url: `${SITE_URL}/support/new-iphone`,
+      lastModified: "2026-12-25",
+      changeFrequency: "yearly",
+      priority: 0.5,
+    },
+    {
       url: `${SITE_URL}/google-maps-timeline-alternative`,
       lastModified: "2026-10-25",
       changeFrequency: "monthly",

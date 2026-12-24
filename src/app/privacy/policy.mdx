@@ -42,7 +42,15 @@ Trace keeps your journal until you delete it. There is currently no automatic de
 
 ### iCloud sync (optional, off by default)
 
-If you turn on iCloud sync in Settings, Trace stores your journal in the private iCloud database of your own Apple Account so it can be restored and shared across your devices. Each day is encrypted on your device before upload, with a key stored in your iCloud Keychain. We cannot decrypt it, and there is no password we can use to recover it. Apple can still see limited information about the stored records, such as their size and when they change. Raw location readings and motion readings are not synced. Photo links and the list of photos you left out sync with the day. Trace does not copy the linked photos into Trace or into its iCloud data. iCloud is provided by Apple under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+If you turn on iCloud sync in Settings, Trace stores your journal in the private iCloud database of your own Apple Account, so that you can restore it on a new iPhone. Each device keeps its own journal, and your devices share your saved places and the names you gave to places. Days that you backed up before Trace 1.2 can also download to your other devices. Trace keeps them encrypted there and does not show them.
+
+Each day is encrypted on your device before upload, with a separate sync key. This is not the device key described above. The sync key is stored in your iCloud Keychain and in an encrypted field of the same iCloud database, so that your new iPhone can open your journal. We cannot read the sync key or decrypt your journal, and there is no password we can use to recover it.
+
+Apple can see limited information about the stored records, such as their size and when they change. Apple encrypts the field that holds the sync key, but that field is end-to-end encrypted only if you turn on [Advanced Data Protection](https://support.apple.com/102651) for iCloud. Without it, Apple may be able to open the field, and so read your iCloud copy.
+
+Trace also stores a record of each device that syncs. The record holds the type and model of the device, such as iPhone 17, when it last synced, and random identifiers for the device and its journal. It does not hold the name you gave the device. Trace encrypts the record, but iCloud also uses the random device identifier as the name of the record, which is not encrypted. Trace uses these records to list your devices in Settings, to show which journals you can restore, and to keep the journals of your other devices when you erase one.
+
+Raw location readings and motion readings are not synced. Photo links and the list of photos you left out sync with the day. Trace does not copy the linked photos into Trace or into its iCloud data. iCloud is provided by Apple under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
 ### Apple services
 
@@ -79,9 +87,9 @@ Recording reminders, the daily story notification and the weekly recap are optio
 - **Keep a saved place's exact location private.**
 - **Turn iCloud sync and reminders** on or off in Settings, and sharing with developers in your device's Analytics & Improvements settings.
 - **Import your Google Maps Timeline** from Settings. Nothing is imported unless you choose a file.
-- **Export your journal** as a file. The export is not encrypted, so keep it somewhere safe.
-- **Delete** individual visits, journeys, days, memories and photos. Removing a photo from Trace does not delete it from your Photos library.
-- **Erase your journal** from Settings, which deletes it from this device and, if you use iCloud sync, from iCloud. Copies already downloaded to your other devices stay there until you erase them on those devices too. Older backups of your device or iCloud may still contain earlier data until they are replaced.
+- **Export your journal** as a file. The export is not encrypted, so keep it somewhere safe. It also lists the model and a random identifier of this device, and of your other devices that sync.
+- **Delete** individual visits, journeys, days, memories and photos. If you backed up a day before Trace 1.2, its old encrypted copy stays in iCloud until you erase everything there. Removing a photo from Trace does not delete it from your Photos library.
+- **Erase your journal** from Settings, which deletes it from this device and, if you use iCloud sync or used it before, from iCloud. If another device also has a journal in iCloud, what that device needs stays there: its journal, the saved places and place names your devices share, days you backed up before Trace 1.2, the device records and the sync key. If another device took over this journal, such as a new iPhone, the journal also stays. To delete all of it, turn on **Also erase journals from other devices** when you erase. If Trace cannot reach your iCloud account, you can erase only this device, and your iCloud copy stays. Copies already downloaded to your other devices stay there until you erase them on those devices too. Older backups of your device or iCloud may still contain earlier data until they are replaced.
 
 Because your journal stays on your device or in your own iCloud account, we do not hold a copy of it and cannot access, correct or delete it for you. You can do this directly in Trace. Depending on where you live, you may have rights to access, correct, delete or object to the processing of personal data we hold, such as bug reports you have sent. To exercise them, [contact us](mailto:support@usetrace.app).
 

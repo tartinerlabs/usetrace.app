@@ -21,6 +21,9 @@ export const metadata: Metadata = {
   twitter: { title, description, images: TWITTER_IMAGE },
 };
 
+const linkClassName =
+  "text-ink underline decoration-line underline-offset-4 hover:decoration-sun";
+
 const sections: { heading: string; items: FaqItem[] }[] = [
   {
     heading: "Permissions",
@@ -116,6 +119,11 @@ const sections: { heading: string; items: FaqItem[] }[] = [
               uses your iCloud storage.
             </p>
             <p>
+              Each device keeps its own journal. Your devices share your saved
+              places. A new iPhone can get back the journal from your old
+              iPhone.
+            </p>
+            <p>
               Trace does not sync raw location and motion readings. Each device
               keeps its own permissions to record.
             </p>
@@ -127,22 +135,26 @@ const sections: { heading: string; items: FaqItem[] }[] = [
         answer: (
           <>
             <p>
-              Set up the new iPhone with Quick Start, and transfer your data
-              directly from your old iPhone. Or restore an encrypted backup from
-              your computer. Both bring your journal and its key. Keep your old
-              iPhone until you see your days on the new iPhone.
+              Turn on iCloud sync in Trace on your old iPhone, then on the new
+              iPhone. Trace asks if you want to restore your journal. You need
+              Trace 1.2.1 or later on the new iPhone. For each step, read{" "}
+              <Link href="/support/new-iphone" className={linkClassName}>
+                Move your journal to a new iPhone
+              </Link>
+              .
             </p>
             <p>
-              At this time, Trace cannot bring your journal back from iCloud on
-              a new iPhone. This applies to iCloud sync and to an iCloud backup.
-              We are working on an update that corrects this. If you use iCloud
-              sync, your journal stays in your iCloud account. Do not use{" "}
-              <strong>Erase Journal…</strong> on the new iPhone, because it also
-              deletes the iCloud copy.
+              If you do not want to use iCloud sync, use Quick Start when you
+              set up the new iPhone, and transfer your data directly from your
+              old iPhone. Or restore an encrypted backup from your computer.
+              Both bring your journal. Keep your old iPhone until you see your
+              days on the new iPhone.
             </p>
             <p>
-              An unencrypted backup on your computer does not include the key of
-              your journal, so Trace cannot open the journal on the new iPhone.
+              Trace cannot open the journal from an iCloud backup, or from a
+              computer backup that is not encrypted. If iCloud sync was on in
+              Trace, Trace can get your journal back from the copy that iCloud
+              sync made.
             </p>
           </>
         ),
@@ -182,11 +194,20 @@ const sections: { heading: string; items: FaqItem[] }[] = [
         answer: (
           <>
             <p>
-              <strong>Erase Journal…</strong> deletes every day, place, route,
-              memory and saved place from this iPhone. If you set up iCloud
-              sync, Trace also deletes the iCloud copy and removes its sync key
-              from iCloud Keychain. Your other devices keep the data that they
-              downloaded before. After that, they do not sync.
+              <strong>Erase journal…</strong> deletes every day, place, route,
+              memory and saved place from this iPhone. If you use iCloud sync,
+              or used it before, Trace also deletes the journal of this iPhone
+              from iCloud.
+            </p>
+            <p>
+              If your other devices also have journals in iCloud, some data
+              stays there for them. This is their journals, the saved places and
+              place names that your devices share, and the days that you backed
+              up before version 1.2. If a new iPhone uses the same journal, that
+              journal also stays. To delete all of this too, turn on{" "}
+              <strong>Also erase journals from other devices</strong> on the
+              same page. Your other devices then stop syncing, but they keep
+              what is on them.
             </p>
             <p>
               If Trace cannot erase the iCloud copy, for example when you are
@@ -221,9 +242,6 @@ const sections: { heading: string; items: FaqItem[] }[] = [
     ],
   },
 ];
-
-const linkClassName =
-  "text-ink underline decoration-line underline-offset-4 hover:decoration-sun";
 
 export default function Page() {
   return (

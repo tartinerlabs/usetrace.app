@@ -592,7 +592,7 @@ const FAQ = [
   {
     question: "Can I erase all my data?",
     answer:
-      "Yes. In Settings, tap Erase Journal. This erases every day, place, route, memory and saved place, and the iCloud copy if you use iCloud sync. Your other devices keep the data that they downloaded before. Older backups of your iPhone can also contain earlier data.",
+      "Yes. In Settings, tap Erase journal. This erases every day, place, route, memory and saved place from your iPhone. If you use iCloud sync, or used it before, it also erases the journal of this iPhone in iCloud. What your other devices need stays in iCloud, unless you choose to erase that too. Older backups of your iPhone can also contain earlier data.",
   },
 ];
 
