@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: `${SITE_URL}/`,
-      lastModified: "2026-10-30",
+      lastModified: "2026-12-26",
       changeFrequency: "monthly",
       priority: 1,
     },
@@ -21,25 +21,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${SITE_URL}/privacy`,
-      lastModified: "2026-10-18",
+      lastModified: "2026-12-26",
       changeFrequency: "yearly",
       priority: 0.5,
     },
     {
       url: `${SITE_URL}/support`,
-      lastModified: "2026-10-23",
+      lastModified: "2026-12-26",
       changeFrequency: "yearly",
       priority: 0.5,
     },
     {
       url: `${SITE_URL}/support/new-iphone`,
-      lastModified: "2026-12-25",
+      lastModified: "2026-12-26",
       changeFrequency: "yearly",
       priority: 0.5,
     },
     {
       url: `${SITE_URL}/google-maps-timeline-alternative`,
-      lastModified: "2026-10-25",
+      lastModified: "2026-12-26",
       changeFrequency: "monthly",
       priority: 0.7,
     },
